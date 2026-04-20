@@ -1,14 +1,14 @@
 import React from "react";
 import { useState } from "react";
 function Calculator() {
-  const [input, setInput] = useState(" ");
+  const [input, setInput] = useState("");
 
   const handleClick = (value) => {
     setInput(input + value);
   };
 
   const clearInput = () => {
-    setInput(" ");
+    setInput("");
   };
   const calculate = () => {
     try {
